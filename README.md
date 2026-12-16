@@ -23,6 +23,10 @@ here yet.*
 More detail: [making it fit](docs/making-it-fit.md) · [the design
 choices](docs/design-choices.md) · [pictures](#pictures)
 
+**The three VanMoof boards:** [ECU S2](https://github.com/grigoredy-gif/VanMoof-S2-ECU) (built, in the bike) ·
+ECU S1 (this one: ordered) ·
+[S1 BMS](https://github.com/grigoredy-gif/VanMoof-S1-BMS) (designed, not ordered)
+
 ## Where the project stands (December 2026)
 
 | Part | State |
@@ -38,7 +42,9 @@ choices](docs/design-choices.md) · [pictures](#pictures)
 VanMoof went bankrupt in 2023. When the electronics of one of its bikes fail,
 there are no spare parts and no documentation. Segreto E-Bikes NL gives these
 bikes a second life with a new battery, a standard motor controller and my board
-in place of VanMoof's main board.
+in place of VanMoof's main board. (For the new battery I also designed a
+[battery management board](https://github.com/grigoredy-gif/VanMoof-S1-BMS), and
+decided not to order it.)
 
 The S1 is an older bike than the S2, and almost nothing inside is the same. Its
 main board sits in its own sealed plastic box. It carries a 2G modem with a SIM
