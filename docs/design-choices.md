@@ -4,8 +4,9 @@
 
 The circuit started from my [ECU
 S2](https://github.com/grigoredy-gif/VanMoof-S2-ECU), which works in a bike.
-These are the places where the S1 needed its own answer. The board hasn't been
-powered yet, so the figures here are calculated unless I say otherwise.
+These are the places where the S1 needed its own answer. The first boards work on
+the bench, but the figures on this page are still the calculated ones, unless I
+say otherwise.
 
 ## A dead battery must not lock you out
 
@@ -30,7 +31,7 @@ also talking. Three choices came out of that:
 - **One large capacitor** carries the first instant of the pulse.
 
 With a poor cable, the calculation still leaves about 0.2 V to spare. That isn't
-much, so it is one of the first things I'll measure. Below that point it should
+much, so it is one of the first things to measure. Below that point it should
 fail gently: the lock gets a little less voltage while the processor keeps
 running.
 
@@ -76,11 +77,11 @@ things:
   and the firmware can put the Wi-Fi and the processor to sleep when the bike is
   parked.
 
-The estimate is comfortable with the lamp off and acceptable with it on. How
-warm it really gets depends on how much the front lamp draws, and nobody has
-measured that yet. It's on the list for the first board.
+A [heat simulation](heat-simulation.md) of the whole board shows where the heat
+goes. How warm it really gets depends on how much the front lamp draws, and nobody
+has measured that yet. It's still on the list.
 
-## What I'll test first
+## The test list
 
 1. A current-limited supply, nothing plugged in: do the supplies come up, and
    does anything get warm?
@@ -89,9 +90,11 @@ measured that yet. It's on the list for the first board.
 3. The motor-controller link, with the test method that found the swapped lines
    on the S2.
 4. The display, then the lights and the buttons.
-5. The closed box with the lamp on, for as long as a real ride.
+5. The closed box with the lamp on, for as long as a real ride. By the simulation
+   that means at least forty minutes, because the box warms up slowly.
 6. The bike.
 
-I'll add the results here, including the ones that prove me wrong.
+The boards work on the bench. The closed box and the bike come next. I'll add the
+results here, including the ones that prove me wrong.
 
 [Back to the overview](../README.md)
